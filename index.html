@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Monisha Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h2 class="logo">Monisha</h2>
+        <ul class="menu">
+            <li class="active">Home</li>
+            <li>Search</li>
+            <li>Your Library</li>
+        </ul>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main">
+        <h1>Tamil Hits</h1>
+
+        <!-- ALBUMS -->
+        <div class="cards">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d">
+                <h3>ARR Classics</h3>
+                <p>Melody forever</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1507838153414-b4b713384a76">
+                <h3>Yuvan Vibes</h3>
+                <p>Soulful beats</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4">
+                <h3>SPB Gold</h3>
+                <p>Legendary voice</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063">
+                <h3>Love Songs</h3>
+                <p>Romantic Tamil</p>
+            </div>
+        </div>
+
+        <!-- SONG LIST -->
+        <h2 class="playlist-title">Popular Tamil Songs</h2>
+
+        <div class="song-list">
+
+            <div class="song" onclick="playSong(this,'Aalaporan Tamizhan','A.R. Rahman')">
+                <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4">
+                <div class="song-details">
+                    <h4>Aalaporan Tamizhan</h4>
+                    <p>A.R. Rahman</p>
+                </div>
+                <span class="time">5:13</span>
+            </div>
+
+            <div class="song" onclick="playSong(this,'Vaathi Coming','Anirudh')">
+                <img src="https://images.unsplash.com/photo-1521335629791-ce4aec67dd47">
+                <div class="song-details">
+                    <h4>Vaathi Coming</h4>
+                    <p>Anirudh Ravichander</p>
+                </div>
+                <span class="time">3:48</span>
+            </div>
+
+            <div class="song" onclick="playSong(this,'Kannana Kanne','Sid Sriram')">
+                <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063">
+                <div class="song-details">
+                    <h4>Kannana Kanne</h4>
+                    <p>Sid Sriram</p>
+                </div>
+                <span class="time">4:32</span>
+            </div>
+
+            <div class="song" onclick="playSong(this,'Adiye','G.V. Prakash')">
+                <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f">
+                <div class="song-details">
+                    <h4>Adiye</h4>
+                    <p>G.V. Prakash Kumar</p>
+                </div>
+                <span class="time">4:47</span>
+            </div>
+
+            <div class="song" onclick="playSong(this,'Unakkenna Venum Sollu','Harris Jayaraj')">
+                <img src="https://images.unsplash.com/photo-1513863324990-ffdc3b2ef9d4">
+                <div class="song-details">
+                    <h4>Unakkenna Venum Sollu</h4>
+                    <p>Harris Jayaraj</p>
+                </div>
+                <span class="time">5:09</span>
+            </div>
+
+            <div class="song" onclick="playSong(this,'Arabic Kuthu','Anirudh')">
+                <img src="https://images.unsplash.com/photo-1487215078519-e21cc028cb29">
+                <div class="song-details">
+                    <h4>Arabic Kuthu</h4>
+                    <p>Anirudh Ravichander</p>
+                </div>
+                <span class="time">3:36</span>
+            </div>
+
+            <div class="song" onclick="playSong(this,'Enna Solla Pogirai','Shankar Mahadevan')">
+                <img src="https://images.unsplash.com/photo-1507838153414-b4b713384a76">
+                <div class="song-details">
+                    <h4>Enna Solla Pogirai</h4>
+                    <p>Shankar Mahadevan</p>
+                </div>
+                <span class="time">5:45</span>
+            </div>
+
+            <div class="song" onclick="playSong(this,'Maruvaarthai','Sid Sriram')">
+                <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d">
+                <div class="song-details">
+                    <h4>Maruvaarthai</h4>
+                    <p>Sid Sriram</p>
+                </div>
+                <span class="time">5:56</span>
+            </div>
+
+            <div class="song" onclick="playSong(this,'Munbe Vaa','A.R. Rahman')">
+                <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f">
+                <div class="song-details">
+                    <h4>Munbe Vaa</h4>
+                    <p>A.R. Rahman</p>
+                </div>
+                <span class="time">5:58</span>
+            </div>
+
+            <div class="song" onclick="playSong(this,'Why This Kolaveri','Anirudh')">
+                <img src="https://images.unsplash.com/photo-1513863324990-ffdc3b2ef9d4">
+                <div class="song-details">
+                    <h4>Why This Kolaveri</h4>
+                    <p>Anirudh</p>
+                </div>
+                <span class="time">4:20</span>
+            </div>
+
+            <div class="song" onclick="playSong(this,'Thalli Pogathey','A.R. Rahman')">
+                <img src="https://images.unsplash.com/photo-1487215078519-e21cc028cb29">
+                <div class="song-details">
+                    <h4>Thalli Pogathey</h4>
+                    <p>A.R. Rahman</p>
+                </div>
+                <span class="time">4:54</span>
+            </div>
+
+            <div class="song" onclick="playSong(this,'Rowdy Baby','Dhanush')">
+                <img src="https://images.unsplash.com/photo-1521335629791-ce4aec67dd47">
+                <div class="song-details">
+                    <h4>Rowdy Baby</h4>
+                    <p>Dhanush</p>
+                </div>
+                <span class="time">4:41</span>
+            </div>
+
+        </div>
+
+    </main>
+</div>
+
+<!-- PLAYER -->
+<footer class="player">
+    <div class="song-info">
+        <img id="player-img" src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f">
+        <div>
+            <h4 id="player-title">Munbe Vaa</h4>
+            <p id="player-artist">A.R. Rahman</p>
+        </div>
+    </div>
+
+    <div class="controls">
+        <span>⏮</span>
+        <span class="play">▶</span>
+        <span>⏭</span>
+    </div>
+
+    <div class="equalizer">
+        <span></span><span></span><span></span><span></span><span></span>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
